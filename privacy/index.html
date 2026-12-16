@@ -3,42 +3,46 @@
 <meta http-equiv="refresh" content="0; url=https://app.50plusmoney.com/privacy/"><link rel="canonical" href="https://app.50plusmoney.com/privacy/">
 <title>プライバシーポリシー｜50+Money School</title><script>location.replace('https://app.50plusmoney.com/privacy/');</script>
 <style>
-:root{--bg:#FFFFFF;--ink:#1E2430;--muted:#5B6275;--line:#D9DEE8;--soft:#F2F4F9;--head:#13264F;--link:#13264F;--band:#13264F;--band-ink:#FFFFFF;--rule:#FFD84D;color-scheme:light}
-@media (prefers-color-scheme: dark){:root{--bg:#11141C;--ink:#ECEFF5;--muted:#AAB2C4;--line:#2B3347;--soft:#1A2030;--head:#FFFFFF;--link:#FFD84D;--band:#0A1330;--band-ink:#FFFFFF;--rule:#FFD84D;color-scheme:dark}}
+:root{--bg:#FFFFFF;--ink:#2B2F33;--muted:#5E666B;--line:#E3E8E7;--soft:#F2FAF9;--aqua:#81CBC5;--link:#2E7F79;--lemon:#F5DF65;--plus:#E0B800;color-scheme:light only}
 *{box-sizing:border-box}
+html{background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;font-size:17px;line-height:1.85;line-break:strict;overflow-wrap:anywhere}
-.band{background:var(--band);color:var(--band-ink)}
-.band .in{max-width:46em;margin:0 auto;padding:14px max(18px,env(safe-area-inset-right,0px)) 14px max(18px,env(safe-area-inset-left,0px))}
-.band a{color:var(--band-ink);text-decoration:none}
-header.band{border-bottom:4px solid var(--rule)}
-.brand{font-weight:700;font-size:20px;line-height:1.4}
-nav.docs{display:flex;flex-wrap:wrap;gap:2px 18px;font-size:15px;line-height:1.7;margin-top:6px}
-nav.docs a{padding:2px 0;border-bottom:2px solid transparent}
-nav.docs a:hover{border-bottom-color:var(--rule)}
-nav.docs a[aria-current]{font-weight:700;border-bottom-color:var(--rule)}
-footer.band{margin-top:56px;border-top:4px solid var(--rule);font-size:14px}
-footer.band p{margin:8px 0 0;color:var(--band-ink);opacity:.85}
+.in{max-width:46em;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+header.site{background:var(--bg);border-bottom:1px solid var(--line)}
+header.site .in{padding-top:16px}
+.brand{display:inline-block;font-weight:700;font-size:20px;line-height:1.4;color:var(--ink);text-decoration:none}
+.brand sup,h1 sup{color:var(--plus)}
+nav.docs{display:flex;flex-wrap:wrap;gap:0 18px;font-size:15px;line-height:1.6;margin-top:6px}
+nav.docs a{padding:6px 0 8px;color:var(--muted);text-decoration:none;border-bottom:3px solid transparent}
+nav.docs a:hover{color:var(--ink)}
+nav.docs a[aria-current]{color:var(--ink);font-weight:700;border-bottom-color:var(--aqua)}
 .wrap{max-width:46em;margin:0 auto;padding:28px max(18px,env(safe-area-inset-right,0px)) 8px max(18px,env(safe-area-inset-left,0px))}
-h1,h2,h3{color:var(--head);text-wrap:balance}
-h1{font-size:28px;line-height:1.4;margin:8px 0 12px;padding-bottom:8px;border-bottom:4px solid var(--rule)}
-h2{font-size:20px;line-height:1.5;margin:40px 0 8px;padding-bottom:4px;border-bottom:3px solid var(--rule);scroll-margin-top:12px}
-h2#youkou-0{margin-top:64px}
-h3{font-size:18px;line-height:1.5;margin:28px 0 6px;padding-bottom:2px;border-bottom:2px solid var(--rule)}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+h1{font-size:27px;line-height:1.45;margin:6px 0 10px;padding-left:12px;border-left:5px solid var(--aqua)}
+h2{font-size:20px;line-height:1.5;margin:44px 0 8px;scroll-margin-top:12px}
+h2{padding-bottom:4px;border-bottom:3px solid var(--lemon);display:table}
+h3{font-size:18px;line-height:1.5;margin:28px 0 6px;scroll-margin-top:12px}
 p,li{overflow-wrap:anywhere}
 ol,ul{padding-left:1.5em} li{margin-top:4px}
 a{color:var(--link);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 sup{font-size:.6em;line-height:0}
 .tbl{overflow-x:auto;margin:10px 0;max-width:100%}
-table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:15px;line-height:1.7;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+th,td{border:0;border-bottom:1px solid var(--line);border-right:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+tr>:last-child{border-right:0} tbody tr:last-child>*{border-bottom:0}
+thead th,table.kv tbody th{background:var(--soft);color:var(--ink);font-weight:700}
 table.c3{min-width:34em} table.c4{min-width:34em}
 table.c4 th,table.c4 td,table.c3 td:first-child{white-space:nowrap}
-th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
-thead th{background:var(--soft);color:var(--head)}
-table.kv tbody th{background:var(--soft);color:var(--head);width:11em;font-weight:700}
+table.kv tbody th{width:11em}
+h2#youkou-0{margin-top:64px}
+footer.site{margin-top:56px;background:#FAF8F2;border-top:1px solid var(--line);font-size:14px}
+footer.site .in{padding-top:6px;padding-bottom:22px}
+footer.site p{margin:8px 0 0;color:var(--muted)}
 @media (max-width:600px){
 table.kv,table.kv tbody,table.kv tr,table.kv th,table.kv td{display:block;width:100%}
+table.kv{border:0;border-radius:0;overflow:visible}
 table.kv thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-table.kv tr{margin:0 0 14px;border:1px solid var(--line)}
+table.kv tr{margin:0 0 12px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
 table.kv th,table.kv td,table.kv tbody th{border:0;width:100%}
 table.kv tbody th{border-bottom:1px solid var(--line)}
 }
